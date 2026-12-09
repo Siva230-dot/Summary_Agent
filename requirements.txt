@@ -5,4 +5,4 @@ langchain-community
 langchain-groq
 pydantic
 python-dotenv
-<package for confident_trace>
+confident-trace
