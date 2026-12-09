@@ -197,3 +197,8 @@ def summarize_url(
                 "the webpage."
             ),
         )
+
+def respond(messages: list[dict]) -> str:
+    """Called by Agent Sandbox with the chat so far; replies with a summary of the last message."""
+    text = messages[-1]["content"]
+    return run_summarizer(text, source="sandbox")["summary"]
